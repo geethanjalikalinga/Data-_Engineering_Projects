@@ -1,9 +1,9 @@
-# 🚚 Fleet & Delivery Performance Analytics
+#  Fleet & Delivery Performance Analytics
 ### End-to-End Data Engineering Project
 
 An end-to-end Data Engineering project built using **Databricks, PySpark, Delta Lake, Lakeflow Spark Declarative Pipelines (SDP), and Databricks Workflows** to analyze fleet operations and delivery performance.
 
-## 📌 Project Overview
+##  Project Overview
 
 This project focuses on analyzing courier delivery operations across three major Indian cities: **Delhi, Mumbai, and Bengaluru**.
 
@@ -11,7 +11,7 @@ The company manages drivers, vehicles, routes, and delivery records through four
 
 The project follows the **Medallion Architecture (Bronze, Silver, and Gold)** to ensure data quality and reliable analytics.
 
-## 🎯 Business Objectives
+##  Business Objectives
 
 - Identify delayed deliveries and understand delay reasons.
 - Analyze driver performance and delivery success rates.
@@ -22,7 +22,7 @@ The project follows the **Medallion Architecture (Bronze, Silver, and Gold)** to
 - Automate pipeline execution using Databricks Workflows.
 - Develop an interactive delivery and fleet analytics dashboard.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -37,7 +37,7 @@ The project follows the **Medallion Architecture (Bronze, Silver, and Gold)** to
 | Databricks AI/BI Dashboard | Data visualization |
 | SQL | Data validation and analysis |
 
-## 📂 Dataset Description
+##  Dataset Description
 
 The project uses four synthetic CSV datasets covering January to June 2026.
 
@@ -49,10 +49,6 @@ The project uses four synthetic CSV datasets covering January to June 2026.
 | deliveries.csv | 4,440 | Delivery transactions |
 
 **Note:** The datasets are synthetic and do not contain real customer or driver information.
-
-## 🏗️ Project Architecture
-
-The project follows the Medallion Architecture:
 
 ### 1. Bronze Layer – Raw Data Ingestion
 - Ingested four CSV files using Auto Loader.
